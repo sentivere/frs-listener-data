@@ -1,8 +1,8 @@
 {
   "baseline_status": "active",
-  "generated": "2026-11-22T12:49:32Z",
+  "generated": "2026-11-23T15:17:33Z",
   "run": {
-    "items_tagged": 590,
+    "items_tagged": 700,
     "modules": {
       "appstore": "ok",
       "bluesky": "ok",
@@ -14,41 +14,25 @@
   },
   "trends": [
     {
-      "capacity_state": "flat",
-      "context_sample": "A person describing a realization that sustainable success requires purpose and belief change, not constant effort.",
-      "delta_vs_prior": 4.0,
-      "first_seen": "2026-11-16",
-      "frequency_7d": 3,
+      "capacity_state": "ready",
+      "context_sample": "Someone expressing exhaustion with rote existence and desire for meaningful change or escape.",
+      "delta_vs_prior": 4.714,
+      "first_seen": "2026-07-13",
+      "frequency_7d": 10,
       "objection": false,
-      "phrase": "true success doesn't come from burnout",
+      "phrase": "sick of going through the motions",
       "product_relevance": "ignition",
       "sources": [
-        "youtube/diaryofaceo"
-      ],
-      "trending_score": 0.63
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A person blocked by a technical issue and uncertain whether they must wait for upstream fixes or can work around it.",
-      "delta_vs_prior": 4.0,
-      "first_seen": "2026-11-16",
-      "frequency_7d": 3,
-      "objection": false,
-      "phrase": "sucks",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck",
-        "bluesky/just existing",
-        "hn/stuck"
+        "bluesky/going through the motions"
       ],
       "trending_score": 0.42
     },
     {
       "capacity_state": "empty",
-      "context_sample": "A post on recognizing dysregulation and how stress compounds when baseline capacity is already depleted.",
-      "delta_vs_prior": 1.835,
+      "context_sample": "Someone acknowledging current depletion while affirming availability to support others.",
+      "delta_vs_prior": 1.875,
       "first_seen": "2026-07-04",
-      "frequency_7d": 51,
+      "frequency_7d": 54,
       "objection": false,
       "phrase": "running on empty",
       "product_relevance": "reset",
@@ -56,70 +40,14 @@
         "bluesky/running on empty",
         "youtube/melrobbins"
       ],
-      "trending_score": 0.41
-    },
-    {
-      "capacity_state": "ready",
-      "context_sample": "A person expressing exhaustion with routine and desire for meaningful change or escape.",
-      "delta_vs_prior": 3.75,
-      "first_seen": "2026-07-13",
-      "frequency_7d": 9,
-      "objection": false,
-      "phrase": "sick of going through the motions",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/going through the motions"
-      ],
-      "trending_score": 0.391
-    },
-    {
-      "capacity_state": "empty",
-      "context_sample": "Someone explaining how prolonged abuse and survival mode can leave victims without a sense of identity.",
-      "delta_vs_prior": 3.75,
-      "first_seen": "2026-10-23",
-      "frequency_7d": 4,
-      "objection": false,
-      "phrase": "survival mode for so long",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/survival mode"
-      ],
-      "trending_score": 0.361
-    },
-    {
-      "capacity_state": "flat",
-      "context_sample": "Someone starting a creative project without clear purpose, turning to music to find inspiration.",
-      "delta_vs_prior": 3.6,
-      "first_seen": "2026-07-07",
-      "frequency_7d": 5,
-      "objection": false,
-      "phrase": "no real direction",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/no direction"
-      ],
-      "trending_score": 0.354
-    },
-    {
-      "capacity_state": "flat",
-      "context_sample": "A sports observer criticizing a team for appearing defeated and disengaged during play.",
-      "delta_vs_prior": 1.207,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 65,
-      "objection": false,
-      "phrase": "going through the motions",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/going through the motions"
-      ],
-      "trending_score": 0.349
+      "trending_score": 0.414
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A comparison of two AI models' strengths, noting one excels at restructuring poorly organized projects while the other performs better on well-structured work.",
-      "delta_vs_prior": 3.0,
+      "context_sample": "Tarot reading framing avoidance of necessary change as leading to stagnation.",
+      "delta_vs_prior": 3.6,
       "first_seen": "2026-07-04",
-      "frequency_7d": 4,
+      "frequency_7d": 5,
       "objection": false,
       "phrase": "stuck in a rut",
       "product_relevance": "ignition",
@@ -127,14 +55,28 @@
         "bluesky/feel stuck",
         "hn/stuck"
       ],
-      "trending_score": 0.343
+      "trending_score": 0.401
+    },
+    {
+      "capacity_state": "flat",
+      "context_sample": "Sports observation that midfield players are disengaged and inattentive during play.",
+      "delta_vs_prior": 1.247,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 68,
+      "objection": false,
+      "phrase": "going through the motions",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/going through the motions"
+      ],
+      "trending_score": 0.352
     },
     {
       "capacity_state": "empty",
-      "context_sample": "Someone reporting multiple forms of distress including burnout and anxiety while separated from their pets.",
-      "delta_vs_prior": 1.057,
+      "context_sample": "Someone unable to make progress on a creative project and attributing it to exhaustion.",
+      "delta_vs_prior": 0.936,
       "first_seen": "2026-07-03",
-      "frequency_7d": 73,
+      "frequency_7d": 67,
       "objection": false,
       "phrase": "burned out",
       "product_relevance": "reset",
@@ -144,14 +86,14 @@
         "bluesky/no direction",
         "hn/burnout"
       ],
-      "trending_score": 0.338
+      "trending_score": 0.327
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A commenter noting a detail from reporting that highlighted how performance metrics can undermine due process.",
-      "delta_vs_prior": 2.143,
+      "context_sample": "Someone describing a song that has remained meaningful since a particular time.",
+      "delta_vs_prior": 2.357,
       "first_seen": "2026-07-04",
-      "frequency_7d": 9,
+      "frequency_7d": 10,
       "objection": false,
       "phrase": "stuck with me",
       "product_relevance": "unclear",
@@ -160,7 +102,7 @@
         "hn/stuck",
         "youtube/chriswilliamson"
       ],
-      "trending_score": 0.293
+      "trending_score": 0.318
     },
     {
       "capacity_state": "ambiguous",
@@ -180,40 +122,69 @@
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A professional passed over for promotion is uncertain whether to pursue a reapplication plan or change jobs.",
-      "delta_vs_prior": 1.395,
+      "context_sample": "A promotional comment describing prior depletion from forced effort and a book purchase that shifted beliefs.",
+      "delta_vs_prior": 2.0,
       "first_seen": "2026-07-04",
-      "frequency_7d": 19,
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "feeling stuck",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/feel stuck",
+        "youtube/diaryofaceo"
+      ],
+      "trending_score": 0.242
+    },
+    {
+      "capacity_state": "empty",
+      "context_sample": "Someone explaining how prolonged abuse and survival mode can leave victims without a sense of identity.",
+      "delta_vs_prior": 2.4,
+      "first_seen": "2026-10-23",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "survival mode for so long",
+      "product_relevance": "reset",
+      "sources": [
+        "bluesky/survival mode"
+      ],
+      "trending_score": 0.234
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "Someone describing stagnation and how their living space has absorbed accumulated negativity.",
+      "delta_vs_prior": 1.2,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 17,
       "objection": false,
       "phrase": "feel stuck",
       "product_relevance": "ignition",
       "sources": [
         "bluesky/feel stuck"
       ],
-      "trending_score": 0.24
+      "trending_score": 0.21
     },
     {
       "capacity_state": "empty",
-      "context_sample": "A viewer exhausted by repetitive media appearances from the same personalities.",
-      "delta_vs_prior": 1.5,
+      "context_sample": "A person describing work consuming their life and eroding time for creative pursuits.",
+      "delta_vs_prior": 1.385,
       "first_seen": "2026-07-13",
       "frequency_7d": 5,
       "objection": false,
       "phrase": "so tired",
       "product_relevance": "reset",
       "sources": [
-        "bluesky/just existing",
+        "bluesky/start over",
         "bluesky/survival mode",
         "hn/midlife",
         "youtube/diaryofaceo",
         "youtube/struthless"
       ],
-      "trending_score": 0.22
+      "trending_score": 0.206
     },
     {
       "capacity_state": "empty",
-      "context_sample": "Someone describing a video game that depleted their motivation so severely it took a decade to complete.",
-      "delta_vs_prior": 1.565,
+      "context_sample": "A player describing how a game's manipulative design tactics have drained their interest to the point of indifference about missing content.",
+      "delta_vs_prior": 1.5,
       "first_seen": "2026-07-04",
       "frequency_7d": 11,
       "objection": false,
@@ -222,12 +193,42 @@
       "sources": [
         "bluesky/burned out"
       ],
-      "trending_score": 0.207
+      "trending_score": 0.201
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A humorous comment about a character's unfortunate appearance.",
-      "delta_vs_prior": 1.636,
+      "context_sample": "Observation that trans people are labeled activists simply for living openly, not for organized advocacy.",
+      "delta_vs_prior": 1.0,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 17,
+      "objection": false,
+      "phrase": "just existing",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/just existing"
+      ],
+      "trending_score": 0.192
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A hospitality worker describing weekend and holiday work schedules that eliminate social connection.",
+      "delta_vs_prior": 1.161,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 11,
+      "objection": false,
+      "phrase": "stuck",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/feel stuck",
+        "bluesky/survival mode",
+        "hn/stuck"
+      ],
+      "trending_score": 0.191
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "Someone describing time lost troubleshooting setup and settling for an alternative tool after abandoning the original.",
+      "delta_vs_prior": 1.5,
       "first_seen": "2026-07-04",
       "frequency_7d": 5,
       "objection": false,
@@ -237,28 +238,71 @@
         "bluesky/feel stuck",
         "hn/stuck"
       ],
-      "trending_score": 0.201
+      "trending_score": 0.187
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A language learner describing the frustration of native speakers reverting to English and offering tools to progress beyond beginner level.",
-      "delta_vs_prior": 1.065,
+      "context_sample": "An artist with many character concepts unable to execute them due to technical skill gaps in drawing specific subjects.",
+      "delta_vs_prior": 1.5,
       "first_seen": "2026-07-04",
-      "frequency_7d": 10,
+      "frequency_7d": 6,
       "objection": false,
-      "phrase": "stuck",
+      "phrase": "stuck in my head",
       "product_relevance": "unclear",
       "sources": [
         "bluesky/feel stuck",
-        "bluesky/survival mode",
         "hn/stuck"
       ],
-      "trending_score": 0.182
+      "trending_score": 0.181
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A writer reflecting that burnout depends on project engagement; loved work sustains high output while disengaging work causes depletion.",
+      "delta_vs_prior": 1.333,
+      "first_seen": "2026-07-03",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "got burned out",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/burned out",
+        "hn/burned out"
+      ],
+      "trending_score": 0.169
     },
     {
       "capacity_state": "flat",
-      "context_sample": "Critic arguing that AI companies lack focus and have produced unwanted products people refuse to adopt.",
-      "delta_vs_prior": 1.161,
+      "context_sample": "Someone recognizing years of work dissatisfaction and now seeking to identify what brings fulfillment.",
+      "delta_vs_prior": 1.5,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 5,
+      "objection": false,
+      "phrase": "just going through the motions",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/going through the motions"
+      ],
+      "trending_score": 0.165
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A person with ADHD expressing frustration that effort and medication cannot prevent time loss and repetitive failure cycles.",
+      "delta_vs_prior": 1.385,
+      "first_seen": "2026-07-08",
+      "frequency_7d": 5,
+      "objection": false,
+      "phrase": "stuck in a loop",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/feel stuck",
+        "hn/stuck"
+      ],
+      "trending_score": 0.165
+    },
+    {
+      "capacity_state": "flat",
+      "context_sample": "A sports fan criticizing a team for poor performance and lack of strategic clarity.",
+      "delta_vs_prior": 1.091,
       "first_seen": "2026-07-04",
       "frequency_7d": 11,
       "objection": false,
@@ -267,21 +311,7 @@
       "sources": [
         "bluesky/no direction"
       ],
-      "trending_score": 0.171
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "Feeling trapped in a prestigious job despite objective career advantages and advancement potential.",
-      "delta_vs_prior": 1.5,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 5,
-      "objection": false,
-      "phrase": "feel so stuck",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck"
-      ],
-      "trending_score": 0.165
+      "trending_score": 0.164
     },
     {
       "capacity_state": "ambiguous",
@@ -296,65 +326,6 @@
         "bluesky/just existing"
       ],
       "trending_score": 0.159
-    },
-    {
-      "capacity_state": "flat",
-      "context_sample": "Someone recognizing years of work dissatisfaction and now seeking to identify what brings fulfillment.",
-      "delta_vs_prior": 1.385,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 5,
-      "objection": false,
-      "phrase": "just going through the motions",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/going through the motions"
-      ],
-      "trending_score": 0.155
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A person with ADHD expressing frustration that effort and medication cannot prevent time loss and repetitive failure cycles.",
-      "delta_vs_prior": 1.286,
-      "first_seen": "2026-07-08",
-      "frequency_7d": 5,
-      "objection": false,
-      "phrase": "stuck in a loop",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.155
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A developer expressing frustration with a mandatory but poor tool lacking viable alternatives in their domain.",
-      "delta_vs_prior": 1.071,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 4,
-      "objection": false,
-      "phrase": "stuck with it",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.151
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A writer describing lingering discomfort from a panel experience and hearing similar feelings from peers about creative constraint.",
-      "delta_vs_prior": 1.2,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 5,
-      "objection": false,
-      "phrase": "stuck in my head",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.147
     },
     {
       "capacity_state": "empty",
@@ -373,31 +344,17 @@
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A political comment suggesting someone's ideological position is so extreme they lack perspective.",
-      "delta_vs_prior": 1.2,
+      "context_sample": "Feeling trapped in a prestigious job despite objective career advantages and advancement potential.",
+      "delta_vs_prior": 1.25,
       "first_seen": "2026-07-04",
-      "frequency_7d": 5,
+      "frequency_7d": 4,
       "objection": false,
-      "phrase": "no sense of direction",
+      "phrase": "feel so stuck",
       "product_relevance": "unclear",
       "sources": [
-        "bluesky/no direction"
+        "bluesky/feel stuck"
       ],
-      "trending_score": 0.138
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone noting that a politician's offense is simply her identity and presence.",
-      "delta_vs_prior": 0.672,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 12,
-      "objection": false,
-      "phrase": "just existing",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/just existing"
-      ],
-      "trending_score": 0.133
+      "trending_score": 0.137
     },
     {
       "capacity_state": "flat",
@@ -410,6 +367,20 @@
       "product_relevance": "ignition",
       "sources": [
         "bluesky/burned out"
+      ],
+      "trending_score": 0.126
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A person describing loss of social media account and the restart required afterward.",
+      "delta_vs_prior": 1.2,
+      "first_seen": "2026-07-05",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "had to start over",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/start over"
       ],
       "trending_score": 0.126
     },
@@ -429,17 +400,31 @@
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A person describing loss of social media account and the restart required afterward.",
-      "delta_vs_prior": 1.091,
-      "first_seen": "2026-07-05",
+      "context_sample": "A developer expressing frustration with a mandatory but poor tool lacking viable alternatives in their domain.",
+      "delta_vs_prior": 0.8,
+      "first_seen": "2026-07-04",
       "frequency_7d": 3,
       "objection": false,
-      "phrase": "had to start over",
+      "phrase": "stuck with it",
       "product_relevance": "unclear",
       "sources": [
-        "bluesky/start over"
+        "hn/stuck"
       ],
-      "trending_score": 0.116
+      "trending_score": 0.12
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A political comment suggesting someone's ideological position is so extreme they lack perspective.",
+      "delta_vs_prior": 0.938,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 4,
+      "objection": false,
+      "phrase": "no sense of direction",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/no direction"
+      ],
+      "trending_score": 0.108
     },
     {
       "capacity_state": "empty",
@@ -458,7 +443,7 @@
     {
       "capacity_state": "empty",
       "context_sample": "A content creator describing depletion from the previous week's work and reusing an earlier design due to lack of energy.",
-      "delta_vs_prior": 0.571,
+      "delta_vs_prior": 0.632,
       "first_seen": "2026-07-04",
       "frequency_7d": 3,
       "objection": false,
@@ -467,7 +452,7 @@
       "sources": [
         "bluesky/burned out"
       ],
-      "trending_score": 0.069
+      "trending_score": 0.075
     }
   ],
   "window_days": 7
