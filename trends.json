@@ -1,8 +1,8 @@
 {
   "baseline_status": "active",
-  "generated": "2026-12-05T13:42:09Z",
+  "generated": "2026-12-06T13:53:54Z",
   "run": {
-    "items_tagged": 748,
+    "items_tagged": 598,
     "modules": {
       "appstore": "ok",
       "bluesky": "ok",
@@ -72,8 +72,8 @@
     },
     {
       "capacity_state": "flat",
-      "context_sample": "Someone pacing and mentally rehearsing creative ideas with intensity about causing fictional harm.",
-      "delta_vs_prior": 0.959,
+      "context_sample": "A fictional military character performs routine tasks after a mission.",
+      "delta_vs_prior": 0.971,
       "first_seen": "2026-07-04",
       "frequency_7d": 54,
       "objection": false,
@@ -82,42 +82,14 @@
       "sources": [
         "bluesky/going through the motions"
       ],
-      "trending_score": 0.326
+      "trending_score": 0.327
     },
     {
       "capacity_state": "empty",
-      "context_sample": "An academic calling for greater attention to researcher burnout in climate and conservation fields.",
-      "delta_vs_prior": 1.017,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 39,
-      "objection": false,
-      "phrase": "running on empty",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/running on empty"
-      ],
-      "trending_score": 0.326
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A brief social media post about exhaustion and platform migration with technical issues.",
-      "delta_vs_prior": 3.0,
+      "context_sample": "A player describing fatigue after 61 hours of gameplay and needing to switch to a different game.",
+      "delta_vs_prior": 0.659,
       "first_seen": "2026-07-03",
-      "frequency_7d": 7,
-      "objection": false,
-      "phrase": "got burned out",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/burned out"
-      ],
-      "trending_score": 0.312
-    },
-    {
-      "capacity_state": "empty",
-      "context_sample": "Someone recalling an intense period of engagement that eventually led to burnout despite initial learning and enjoyment.",
-      "delta_vs_prior": 0.6,
-      "first_seen": "2026-07-03",
-      "frequency_7d": 46,
+      "frequency_7d": 50,
       "objection": false,
       "phrase": "burned out",
       "product_relevance": "reset",
@@ -125,21 +97,21 @@
         "bluesky/burned out",
         "hn/burned out"
       ],
-      "trending_score": 0.296
+      "trending_score": 0.301
     },
     {
-      "capacity_state": "flat",
-      "context_sample": "A person who once enjoyed conventions but lost interest due to fatigue and negative social experiences.",
-      "delta_vs_prior": 2.4,
+      "capacity_state": "empty",
+      "context_sample": "A sports commentary questioning whether a team's poor performance reflects tactical issues or resource exhaustion.",
+      "delta_vs_prior": 0.792,
       "first_seen": "2026-07-04",
-      "frequency_7d": 7,
+      "frequency_7d": 32,
       "objection": false,
-      "phrase": "burned out on it",
-      "product_relevance": "ignition",
+      "phrase": "running on empty",
+      "product_relevance": "reset",
       "sources": [
-        "bluesky/burned out"
+        "bluesky/running on empty"
       ],
-      "trending_score": 0.258
+      "trending_score": 0.263
     },
     {
       "capacity_state": "ambiguous",
@@ -159,17 +131,31 @@
     },
     {
       "capacity_state": "flat",
-      "context_sample": "Someone describing multiple physical changes and feeling lost without guidance, returning to a disoriented state from decades ago.",
-      "delta_vs_prior": 1.231,
+      "context_sample": "A person who once enjoyed conventions but lost interest due to fatigue and negative social experiences.",
+      "delta_vs_prior": 1.909,
       "first_seen": "2026-07-04",
-      "frequency_7d": 15,
+      "frequency_7d": 6,
       "objection": false,
-      "phrase": "no direction",
+      "phrase": "burned out on it",
       "product_relevance": "ignition",
       "sources": [
-        "bluesky/no direction"
+        "bluesky/burned out"
       ],
-      "trending_score": 0.201
+      "trending_score": 0.208
+    },
+    {
+      "capacity_state": "empty",
+      "context_sample": "Someone depleted and overwhelmed, avoiding adding responsibilities while frustrated by unresolved obligations.",
+      "delta_vs_prior": 1.688,
+      "first_seen": "2026-07-06",
+      "frequency_7d": 8,
+      "objection": false,
+      "phrase": "so burned out",
+      "product_relevance": "reset",
+      "sources": [
+        "bluesky/burned out"
+      ],
+      "trending_score": 0.2
     },
     {
       "capacity_state": "empty",
@@ -228,11 +214,25 @@
       "trending_score": 0.198
     },
     {
+      "capacity_state": "ambiguous",
+      "context_sample": "A brief social media post about exhaustion and platform migration with technical issues.",
+      "delta_vs_prior": 1.8,
+      "first_seen": "2026-07-03",
+      "frequency_7d": 5,
+      "objection": false,
+      "phrase": "got burned out",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/burned out"
+      ],
+      "trending_score": 0.192
+    },
+    {
       "capacity_state": "empty",
       "context_sample": "A person describing their country in crisis mode due to political setbacks affecting energy transition.",
-      "delta_vs_prior": 0.792,
+      "delta_vs_prior": 0.844,
       "first_seen": "2026-07-04",
-      "frequency_7d": 18,
+      "frequency_7d": 17,
       "objection": false,
       "phrase": "survival mode",
       "product_relevance": "reset",
@@ -240,7 +240,7 @@
         "bluesky/burned out",
         "bluesky/survival mode"
       ],
-      "trending_score": 0.179
+      "trending_score": 0.178
     },
     {
       "capacity_state": "empty",
@@ -257,51 +257,9 @@
       "trending_score": 0.177
     },
     {
-      "capacity_state": "empty",
-      "context_sample": "A person wanting to exercise for emotional wellbeing but too depleted to follow through.",
-      "delta_vs_prior": 1.412,
-      "first_seen": "2026-07-06",
-      "frequency_7d": 7,
-      "objection": false,
-      "phrase": "so burned out",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/burned out"
-      ],
-      "trending_score": 0.169
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A description of a peaceful, meditative aesthetic experience in a game environment.",
-      "delta_vs_prior": 0.818,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 14,
-      "objection": false,
-      "phrase": "just existing",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/just existing"
-      ],
-      "trending_score": 0.158
-    },
-    {
-      "capacity_state": "empty",
-      "context_sample": "A former engaged player describing exhaustion from perfectionist habits that made returning to a game feel impossible.",
-      "delta_vs_prior": 1.031,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 10,
-      "objection": false,
-      "phrase": "burned me out",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/burned out"
-      ],
-      "trending_score": 0.153
-    },
-    {
       "capacity_state": "ambiguous",
       "context_sample": "Someone supportive of curriculum reform efforts while reflecting on personal educational benefits.",
-      "delta_vs_prior": 1.364,
+      "delta_vs_prior": 1.667,
       "first_seen": "2026-10-18",
       "frequency_7d": 4,
       "objection": false,
@@ -310,35 +268,49 @@
       "sources": [
         "bluesky/no direction"
       ],
-      "trending_score": 0.147
-    },
-    {
-      "capacity_state": "empty",
-      "context_sample": "Someone describing how overplaying a game diminished their enjoyment, but pacing themselves better on a replay.",
-      "delta_vs_prior": 1.286,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 5,
-      "objection": false,
-      "phrase": "burned myself out",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/burned out"
-      ],
-      "trending_score": 0.146
+      "trending_score": 0.174
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A reflection on a game's ending and its emotional impact.",
-      "delta_vs_prior": 1.2,
+      "context_sample": "Someone describing a state of mere existence without enjoyment or engagement in life.",
+      "delta_vs_prior": 0.75,
       "first_seen": "2026-07-04",
-      "frequency_7d": 5,
+      "frequency_7d": 13,
       "objection": false,
-      "phrase": "stuck with me",
+      "phrase": "just existing",
       "product_relevance": "unclear",
+      "sources": [
+        "bluesky/just existing"
+      ],
+      "trending_score": 0.145
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A tarot reading describing someone who had creative momentum but is now resisting forward movement.",
+      "delta_vs_prior": 0.737,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 13,
+      "objection": false,
+      "phrase": "feel stuck",
+      "product_relevance": "ignition",
       "sources": [
         "bluesky/feel stuck"
       ],
-      "trending_score": 0.138
+      "trending_score": 0.144
+    },
+    {
+      "capacity_state": "flat",
+      "context_sample": "Someone describing multiple physical changes and feeling lost without guidance, returning to a disoriented state from decades ago.",
+      "delta_vs_prior": 0.786,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 10,
+      "objection": false,
+      "phrase": "no direction",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/no direction"
+      ],
+      "trending_score": 0.131
     },
     {
       "capacity_state": "empty",
@@ -355,42 +327,13 @@
       "trending_score": 0.126
     },
     {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone describing a sense of impasse in communication efforts and resignation to a changed reality.",
-      "delta_vs_prior": 0.621,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 11,
-      "objection": false,
-      "phrase": "feel stuck",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/feel stuck"
-      ],
-      "trending_score": 0.122
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone frustrated by the gap between their authentic online self and their constrained offline identity, feeling nearly ready for change.",
-      "delta_vs_prior": 0.923,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 3,
-      "objection": false,
-      "phrase": "stuck here",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.112
-    },
-    {
       "capacity_state": "empty",
-      "context_sample": "Someone describing total depletion from a high-demand volunteer role layered on top of neglected paid work.",
-      "delta_vs_prior": 1.0,
+      "context_sample": "A writer describing a long pause in productivity after overextending, now defaulting to distraction instead of the work.",
+      "delta_vs_prior": 0.938,
       "first_seen": "2026-07-04",
-      "frequency_7d": 3,
+      "frequency_7d": 4,
       "objection": false,
-      "phrase": "completely burned out",
+      "phrase": "burned myself out",
       "product_relevance": "reset",
       "sources": [
         "bluesky/burned out"
@@ -399,8 +342,36 @@
     },
     {
       "capacity_state": "ambiguous",
+      "context_sample": "A reflection on a game's ending and its emotional impact.",
+      "delta_vs_prior": 0.938,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 4,
+      "objection": false,
+      "phrase": "stuck with me",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/feel stuck"
+      ],
+      "trending_score": 0.108
+    },
+    {
+      "capacity_state": "empty",
+      "context_sample": "A former engaged player describing exhaustion from perfectionist habits that made returning to a game feel impossible.",
+      "delta_vs_prior": 0.706,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 7,
+      "objection": false,
+      "phrase": "burned me out",
+      "product_relevance": "reset",
+      "sources": [
+        "bluesky/burned out"
+      ],
+      "trending_score": 0.106
+    },
+    {
+      "capacity_state": "ambiguous",
       "context_sample": "A humorous anecdote about a persistent unwanted memory.",
-      "delta_vs_prior": 0.75,
+      "delta_vs_prior": 0.833,
       "first_seen": "2026-07-04",
       "frequency_7d": 4,
       "objection": false,
@@ -409,43 +380,14 @@
       "sources": [
         "bluesky/feel stuck"
       ],
-      "trending_score": 0.091
+      "trending_score": 0.099
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "Someone experiencing confusion about their life stage and temporal identity, unable to settle into a sense of where they belong.",
-      "delta_vs_prior": 0.632,
-      "first_seen": "2026-07-08",
-      "frequency_7d": 3,
-      "objection": false,
-      "phrase": "stuck in a loop",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.083
-    },
-    {
-      "capacity_state": "flat",
-      "context_sample": "A brief dismissal of a performer or group as lacking genuine engagement or quality.",
-      "delta_vs_prior": 0.632,
+      "context_sample": "Someone caught between wanting to unfollow someone and feeling obligated to stay engaged out of local pride.",
+      "delta_vs_prior": 0.45,
       "first_seen": "2026-07-04",
-      "frequency_7d": 3,
-      "objection": false,
-      "phrase": "just going through the motions",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/going through the motions"
-      ],
-      "trending_score": 0.075
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A complaint about traffic light design in Colorado that traps drivers in wrong lanes.",
-      "delta_vs_prior": 0.3,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 3,
+      "frequency_7d": 5,
       "objection": false,
       "phrase": "stuck",
       "product_relevance": "unclear",
@@ -453,7 +395,7 @@
         "bluesky/feel stuck",
         "hn/stuck"
       ],
-      "trending_score": 0.05
+      "trending_score": 0.075
     }
   ],
   "window_days": 7
