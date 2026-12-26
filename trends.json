@@ -1,8 +1,8 @@
 {
   "baseline_status": "active",
-  "generated": "2026-12-25T11:45:58Z",
+  "generated": "2026-12-26T11:14:34Z",
   "run": {
-    "items_tagged": 599,
+    "items_tagged": 550,
     "modules": {
       "appstore": "ok",
       "bluesky": "ok",
@@ -13,21 +13,6 @@
     "tagging_mode": "batch"
   },
   "trends": [
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A promotional comment describing a shift from effortful striving to belief change via a specific book.",
-      "delta_vs_prior": 5.0,
-      "first_seen": "2026-12-19",
-      "frequency_7d": 4,
-      "objection": true,
-      "phrase": "feeling stuck no matter how hard you try",
-      "product_relevance": "unclear",
-      "sources": [
-        "youtube/chriswilliamson",
-        "youtube/struthless"
-      ],
-      "trending_score": 0.64
-    },
     {
       "capacity_state": "flat",
       "context_sample": "Someone frustrated by stagnation while others progressed, who discovered hidden internal blocks were the real obstacle and is learning to recognize them.",
@@ -41,6 +26,21 @@
         "youtube/melrobbins"
       ],
       "trending_score": 0.63
+    },
+    {
+      "capacity_state": "ready",
+      "context_sample": "Someone whose racing thoughts outpace their ability to act, finding relief in a recommended resource.",
+      "delta_vs_prior": 4.0,
+      "first_seen": "2026-12-20",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "stuck in my own head",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/feel stuck",
+        "youtube/melrobbins"
+      ],
+      "trending_score": 0.462
     },
     {
       "capacity_state": "ambiguous",
@@ -57,45 +57,14 @@
       "trending_score": 0.395
     },
     {
-      "capacity_state": "ambiguous",
-      "context_sample": "A promotional comment describing a shift from effortful striving to belief change via a specific book.",
-      "delta_vs_prior": 2.077,
-      "first_seen": "2026-11-27",
-      "frequency_7d": 8,
-      "objection": false,
-      "phrase": "operating from fear and scarcity",
-      "product_relevance": "unclear",
-      "sources": [
-        "youtube/chriswilliamson",
-        "youtube/diaryofaceo",
-        "youtube/struthless"
-      ],
-      "trending_score": 0.392
-    },
-    {
-      "capacity_state": "ready",
-      "context_sample": "Someone describing a shift from effortful striving to a book-based belief change that produced unexpected results.",
-      "delta_vs_prior": 2.4,
-      "first_seen": "2026-10-27",
-      "frequency_7d": 3,
-      "objection": true,
-      "phrase": "force everything",
-      "product_relevance": "both",
-      "sources": [
-        "youtube/chriswilliamson",
-        "youtube/struthless"
-      ],
-      "trending_score": 0.39
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A rhetorical question suggesting someone is functioning despite burnout.",
+      "capacity_state": "empty",
+      "context_sample": "A news story about healthcare workers experiencing worsening conditions despite AI implementation promises.",
       "delta_vs_prior": 4.0,
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-23",
       "frequency_7d": 3,
       "objection": false,
-      "phrase": "burned out person",
-      "product_relevance": "unclear",
+      "phrase": "burned-out nurses",
+      "product_relevance": "reset",
       "sources": [
         "bluesky/burned out"
       ],
@@ -116,6 +85,34 @@
       "trending_score": 0.378
     },
     {
+      "capacity_state": "ready",
+      "context_sample": "A fitness coach addressing clients who start strong but lose momentum, offering a recovery-focused alternative.",
+      "delta_vs_prior": 4.0,
+      "first_seen": "2026-12-26",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "burned you out again",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/burned out"
+      ],
+      "trending_score": 0.378
+    },
+    {
+      "capacity_state": "ready",
+      "context_sample": "A fitness coach addressing clients who start strong but lose momentum, offering a recovery-focused alternative.",
+      "delta_vs_prior": 4.0,
+      "first_seen": "2026-12-26",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "crushed week 1",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/burned out"
+      ],
+      "trending_score": 0.378
+    },
+    {
       "capacity_state": "ambiguous",
       "context_sample": "A nostalgic reflection on a childhood movie that left a lasting impression despite its poor quality.",
       "delta_vs_prior": 3.5,
@@ -132,10 +129,10 @@
     },
     {
       "capacity_state": "flat",
-      "context_sample": "A political complaint about officials performing their duties without meaningful action or results.",
-      "delta_vs_prior": 0.933,
+      "context_sample": "A person unable to locate meaning or joy in holiday activities and indifferent about repeating them.",
+      "delta_vs_prior": 0.75,
       "first_seen": "2026-07-04",
-      "frequency_7d": 50,
+      "frequency_7d": 41,
       "objection": false,
       "phrase": "going through the motions",
       "product_relevance": "ignition",
@@ -144,26 +141,40 @@
         "bluesky/just existing",
         "youtube/chriswilliamson"
       ],
-      "trending_score": 0.328
+      "trending_score": 0.312
     },
     {
       "capacity_state": "empty",
-      "context_sample": "Someone describing loss of enjoyment in holiday films due to overexposure.",
-      "delta_vs_prior": 0.735,
+      "context_sample": "A supportive message reframing rest as a necessary physiological response rather than laziness.",
+      "delta_vs_prior": 1.2,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 33,
+      "objection": false,
+      "phrase": "survival mode",
+      "product_relevance": "reset",
+      "sources": [
+        "bluesky/survival mode"
+      ],
+      "trending_score": 0.306
+    },
+    {
+      "capacity_state": "empty",
+      "context_sample": "Someone reflecting on past burnout and the realization that recovery is essential to sustainable productivity.",
+      "delta_vs_prior": 0.689,
       "first_seen": "2026-07-03",
-      "frequency_7d": 48,
+      "frequency_7d": 44,
       "objection": false,
       "phrase": "burned out",
       "product_relevance": "reset",
       "sources": [
         "bluesky/burned out"
       ],
-      "trending_score": 0.306
+      "trending_score": 0.302
     },
     {
       "capacity_state": "empty",
-      "context_sample": "A media industry observer noting widespread depletion across newsrooms amid platform shifts and information overload.",
-      "delta_vs_prior": 0.991,
+      "context_sample": "Someone describing early depletion in their day.",
+      "delta_vs_prior": 1.0,
       "first_seen": "2026-07-04",
       "frequency_7d": 34,
       "objection": false,
@@ -172,6 +183,22 @@
       "sources": [
         "bluesky/running on empty",
         "youtube/mattdavella"
+      ],
+      "trending_score": 0.3
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A listener noting that a specific idea from content resonated and stayed with them.",
+      "delta_vs_prior": 2.357,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 10,
+      "objection": false,
+      "phrase": "stuck with me",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/feel stuck",
+        "hn/stuck",
+        "youtube/melrobbins"
       ],
       "trending_score": 0.299
     },
@@ -190,21 +217,6 @@
       "trending_score": 0.294
     },
     {
-      "capacity_state": "empty",
-      "context_sample": "Someone describing prolonged unexplained illness dismissed by standard medical testing.",
-      "delta_vs_prior": 1.714,
-      "first_seen": "2026-12-14",
-      "frequency_7d": 3,
-      "objection": false,
-      "phrase": "numbers were fine",
-      "product_relevance": "reset",
-      "sources": [
-        "youtube/chriswilliamson",
-        "youtube/melrobbins"
-      ],
-      "trending_score": 0.287
-    },
-    {
       "capacity_state": "ambiguous",
       "context_sample": "Someone expressing exhaustion and despair about being confined at home during the holidays.",
       "delta_vs_prior": 2.4,
@@ -220,47 +232,33 @@
       "trending_score": 0.26
     },
     {
-      "capacity_state": "ambiguous",
-      "context_sample": "An analysis suggesting a creator inherited a project lacking focus and hopes sustained effort will produce coherent results.",
-      "delta_vs_prior": 2.4,
-      "first_seen": "2026-07-06",
-      "frequency_7d": 7,
-      "objection": false,
-      "phrase": "no clear direction",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/no direction"
-      ],
-      "trending_score": 0.258
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone expressing gratitude for close friendships that have endured and provided consistent emotional support.",
-      "delta_vs_prior": 2.143,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 9,
-      "objection": false,
-      "phrase": "stuck with me",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.256
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone acknowledging a mistake in their work and needing to restart the task.",
-      "delta_vs_prior": 1.95,
+      "capacity_state": "empty",
+      "context_sample": "A person who lost interest in a daily viewing habit after pushing hard to meet an annual goal.",
+      "delta_vs_prior": 1.773,
       "first_seen": "2026-07-04",
       "frequency_7d": 12,
       "objection": false,
-      "phrase": "start over",
-      "product_relevance": "unclear",
+      "phrase": "burned me out",
+      "product_relevance": "reset",
       "sources": [
-        "bluesky/start over"
+        "bluesky/burned out",
+        "hn/burned out"
       ],
-      "trending_score": 0.247
+      "trending_score": 0.238
+    },
+    {
+      "capacity_state": "flat",
+      "context_sample": "Someone spending a holiday in low mood and passive presence due to family strain.",
+      "delta_vs_prior": 2.4,
+      "first_seen": "2026-11-09",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "just kind of existing",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/just existing"
+      ],
+      "trending_score": 0.234
     },
     {
       "capacity_state": "flat",
@@ -278,22 +276,8 @@
     },
     {
       "capacity_state": "empty",
-      "context_sample": "A person with no holiday plans using video games as a coping mechanism while in survival mode with their partner's family.",
-      "delta_vs_prior": 0.907,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 25,
-      "objection": false,
-      "phrase": "survival mode",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/survival mode"
-      ],
-      "trending_score": 0.232
-    },
-    {
-      "capacity_state": "empty",
       "context_sample": "Someone describing fatigue and a state of minimal engagement or presence.",
-      "delta_vs_prior": 1.5,
+      "delta_vs_prior": 1.667,
       "first_seen": "2026-07-18",
       "frequency_7d": 4,
       "objection": false,
@@ -304,7 +288,49 @@
         "hn/burned out",
         "youtube/mattdavella"
       ],
-      "trending_score": 0.199
+      "trending_score": 0.217
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "An analysis suggesting a creator inherited a project lacking focus and hopes sustained effort will produce coherent results.",
+      "delta_vs_prior": 1.909,
+      "first_seen": "2026-07-06",
+      "frequency_7d": 6,
+      "objection": false,
+      "phrase": "no clear direction",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/no direction"
+      ],
+      "trending_score": 0.208
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "Someone praising a supportive family member and humorously advising others to replace unsupportive partners.",
+      "delta_vs_prior": 1.565,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 11,
+      "objection": false,
+      "phrase": "start over",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/start over"
+      ],
+      "trending_score": 0.207
+    },
+    {
+      "capacity_state": "empty",
+      "context_sample": "Someone describing a workplace pattern of cycling through overworked individuals until they collapse.",
+      "delta_vs_prior": 2.0,
+      "first_seen": "2026-07-05",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "burned the fuck out",
+      "product_relevance": "reset",
+      "sources": [
+        "bluesky/burned out"
+      ],
+      "trending_score": 0.198
     },
     {
       "capacity_state": "ready",
@@ -321,76 +347,32 @@
       "trending_score": 0.198
     },
     {
-      "capacity_state": "empty",
-      "context_sample": "A working parent caught in a cycle of daytime work and nighttime infant care, experiencing exhaustion and irritability with no clear relief.",
-      "delta_vs_prior": 1.5,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 3,
+      "capacity_state": "ambiguous",
+      "context_sample": "A promotional comment describing a shift from effortful striving to belief change via a specific book.",
+      "delta_vs_prior": 1.0,
+      "first_seen": "2026-11-27",
+      "frequency_7d": 4,
       "objection": false,
-      "phrase": "exhausted",
-      "product_relevance": "reset",
+      "phrase": "operating from fear and scarcity",
+      "product_relevance": "unclear",
       "sources": [
-        "bluesky/start over",
-        "youtube/mattdavella"
+        "youtube/chriswilliamson"
       ],
-      "trending_score": 0.187
+      "trending_score": 0.19
     },
     {
       "capacity_state": "flat",
       "context_sample": "A critique of consistent daily action without a defined goal or strategy.",
-      "delta_vs_prior": 1.071,
+      "delta_vs_prior": 0.977,
       "first_seen": "2026-07-04",
-      "frequency_7d": 14,
+      "frequency_7d": 13,
       "objection": false,
       "phrase": "no direction",
       "product_relevance": "ignition",
       "sources": [
         "bluesky/no direction"
       ],
-      "trending_score": 0.18
-    },
-    {
-      "capacity_state": "empty",
-      "context_sample": "A player frustrated by hidden objectives that forced repeated playthroughs and exhausted their engagement.",
-      "delta_vs_prior": 1.304,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 9,
-      "objection": false,
-      "phrase": "burned me out",
-      "product_relevance": "reset",
-      "sources": [
-        "bluesky/burned out",
-        "hn/burned out"
-      ],
-      "trending_score": 0.178
-    },
-    {
-      "capacity_state": "flat",
-      "context_sample": "A sports commentator observing that most players lack genuine effort or investment in bowl games.",
-      "delta_vs_prior": 1.5,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 6,
-      "objection": false,
-      "phrase": "just going through the motions",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/going through the motions"
-      ],
-      "trending_score": 0.171
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "A trans person describing the daily hardship of existing in a hostile environment.",
-      "delta_vs_prior": 1.5,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 4,
-      "objection": false,
-      "phrase": "just for existing",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/just existing"
-      ],
-      "trending_score": 0.159
+      "trending_score": 0.166
     },
     {
       "capacity_state": "ambiguous",
@@ -409,23 +391,8 @@
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "Someone recommending analog writing as a tool to break through mental stagnation and clarify thinking.",
-      "delta_vs_prior": 0.818,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 11,
-      "objection": false,
-      "phrase": "feel stuck",
-      "product_relevance": "ignition",
-      "sources": [
-        "bluesky/feel stuck",
-        "youtube/melrobbins"
-      ],
-      "trending_score": 0.148
-    },
-    {
-      "capacity_state": "ambiguous",
       "context_sample": "A critique of a creator's funding practices and their impact on marginalized groups.",
-      "delta_vs_prior": 0.878,
+      "delta_vs_prior": 0.9,
       "first_seen": "2026-07-04",
       "frequency_7d": 11,
       "objection": false,
@@ -434,35 +401,66 @@
       "sources": [
         "bluesky/just existing"
       ],
-      "trending_score": 0.145
+      "trending_score": 0.147
     },
     {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone taking a vacation after a demanding period, recognizing depletion and needing recovery before the final work stretch.",
-      "delta_vs_prior": 1.333,
-      "first_seen": "2026-07-11",
-      "frequency_7d": 3,
+      "capacity_state": "flat",
+      "context_sample": "A sports commentator observing that most players lack genuine effort or investment in bowl games.",
+      "delta_vs_prior": 1.2,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 5,
       "objection": false,
-      "phrase": "get burned out",
-      "product_relevance": "unclear",
+      "phrase": "just going through the motions",
+      "product_relevance": "ignition",
       "sources": [
-        "bluesky/burned out"
+        "bluesky/going through the motions"
       ],
       "trending_score": 0.138
     },
     {
       "capacity_state": "ambiguous",
-      "context_sample": "A fan expressing disengagement from MCU films due to perceived lack of substance and craft.",
-      "delta_vs_prior": 1.333,
-      "first_seen": "2026-07-28",
-      "frequency_7d": 3,
+      "context_sample": "A reflection on mathematical problems remaining unsolved despite new technical tools lacking conceptual frameworks.",
+      "delta_vs_prior": 0.808,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 6,
       "objection": false,
-      "phrase": "no art direction",
+      "phrase": "stuck",
       "product_relevance": "unclear",
       "sources": [
-        "bluesky/no direction"
+        "bluesky/feel stuck",
+        "hn/stuck"
       ],
-      "trending_score": 0.138
+      "trending_score": 0.127
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A user frustrated with one tool's over-engineering and locked into another option that better matches their workflow.",
+      "delta_vs_prior": 0.614,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 8,
+      "objection": false,
+      "phrase": "feel stuck",
+      "product_relevance": "ignition",
+      "sources": [
+        "bluesky/feel stuck",
+        "hn/stuck",
+        "youtube/melrobbins"
+      ],
+      "trending_score": 0.116
+    },
+    {
+      "capacity_state": "ambiguous",
+      "context_sample": "A trans person describing the daily hardship of existing in a hostile environment.",
+      "delta_vs_prior": 1.091,
+      "first_seen": "2026-07-04",
+      "frequency_7d": 3,
+      "objection": false,
+      "phrase": "just for existing",
+      "product_relevance": "unclear",
+      "sources": [
+        "bluesky/just existing"
+      ],
+      "trending_score": 0.116
     },
     {
       "capacity_state": "ambiguous",
@@ -477,21 +475,6 @@
         "bluesky/feel stuck"
       ],
       "trending_score": 0.072
-    },
-    {
-      "capacity_state": "ambiguous",
-      "context_sample": "Someone feeling obligated to prioritize people they barely know to avoid social consequences, leaving them depleted and resentful.",
-      "delta_vs_prior": 0.4,
-      "first_seen": "2026-07-04",
-      "frequency_7d": 3,
-      "objection": false,
-      "phrase": "stuck",
-      "product_relevance": "unclear",
-      "sources": [
-        "bluesky/feel stuck",
-        "hn/stuck"
-      ],
-      "trending_score": 0.066
     }
   ],
   "window_days": 7
